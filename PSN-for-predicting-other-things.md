@@ -9,6 +9,7 @@ Disease Prevention
 * https://cardiooncologyjournal.biomedcentral.com/articles/10.1186/s40959-022-00151-0
 * https://appliednetsci.springeropen.com/articles/10.1007/s41109-023-00582-3
 * https://www.nature.com/articles/s41598-022-10441-3
+* https://www.science.org/doi/10.1126/sciadv.abg9551
 
 Drug Recommendation
 * https://academic.oup.com/bioinformatics/article/39/1/btad003/6972773
